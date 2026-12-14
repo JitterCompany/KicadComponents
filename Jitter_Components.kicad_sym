@@ -5299,7 +5299,7 @@
 				)
 			)
 		)
-		(property "coil resistance " "1440 Ohm"
+		(property "coil resistance" "1440 Ohm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15720,7 +15720,7 @@
 				)
 			)
 		)
-		(property "coil resistance " "640 Ohm"
+		(property "coil resistance" "640 Ohm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
