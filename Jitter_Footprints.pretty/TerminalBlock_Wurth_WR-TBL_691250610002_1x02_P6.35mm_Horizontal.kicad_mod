@@ -54,7 +54,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_line
-		(start -0.3 8.02)
+		(start 0.3 8.02)
 		(end -3.295 8.02)
 		(stroke
 			(width 0.12)
@@ -78,19 +78,6 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
-	)
-	(fp_poly
-		(pts
-			(xy 0 8.02)
-			(xy 0.44 8.63)
-			(xy -0.44 8.63)
-		)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(fill yes)
 		(layer "F.SilkS")
 	)
 	(fp_rect
