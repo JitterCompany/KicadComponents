@@ -364,7 +364,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0)
-		(chamfer_ratio 0.5)
+		(chamfer_ratio 0.3)
 		(chamfer bottom_left)
 	)
 	(pad "2" thru_hole oval
