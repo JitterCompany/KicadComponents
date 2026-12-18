@@ -2,7 +2,7 @@
 	(version 20241229)
 	(generator "kicad-footprint-generator")
 	(layer "F.Cu")
-	(descr "Molex Nano-Fit Power Connectors, 105309-xx04, 4 Pins per row (http://www.molex.com/pdm_docs/sd/1053091203_sd.pdf), generated with kicad-footprint-generator")
+	(descr "Molex Nano-Fit Power Connectors, 105309-xx04, 4 Pins per row (http://www.molex.com/pdm_docs/sd/1053091203_sd.pdf), generated with kicad-footprint-generator. Pads 1.9x1.7 mm (KiCad stock 2.2x1.7) for 0.25 mm copper clearance to the peg hole.")
 	(tags "connector Molex Nano-Fit vertical")
 	(property "Reference" "REF**"
 		(at 0 -2.92 0)
@@ -359,7 +359,7 @@
 	)
 	(pad "1" thru_hole roundrect
 		(at 0 0)
-		(size 2.2 1.7)
+		(size 1.9 1.7)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -367,21 +367,21 @@
 	)
 	(pad "2" thru_hole oval
 		(at 0 2.5)
-		(size 2.2 1.7)
+		(size 1.9 1.7)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 	)
 	(pad "3" thru_hole oval
 		(at 0 5)
-		(size 2.2 1.7)
+		(size 1.9 1.7)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 	)
 	(pad "4" thru_hole oval
 		(at 0 7.5)
-		(size 2.2 1.7)
+		(size 1.9 1.7)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
