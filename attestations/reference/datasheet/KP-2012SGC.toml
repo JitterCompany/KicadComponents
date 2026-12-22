@@ -1,0 +1,14 @@
+doc_id       = "https://www.kingbrightusa.com/images/catalog/SPEC/KP-2012SGC.pdf"
+manufacturer = "Kingbright"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  mark         = "other: arrow pointing to cathode"
+  part         = "KP-2012SGC"
+  package      = "LED_0805_2012Metric"
+  mpns         = ["KP-2012SGC"]
+  confidence   = "manual"
+  marked       = "cathode"

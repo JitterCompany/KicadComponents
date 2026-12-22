@@ -1,0 +1,17 @@
+doc_id       = "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+manufacturer = "JST"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  pad_layout   = "same"
+  joined       = []
+  part         = "B10B-PH-SM4-TB"
+  package      = "JST_PH_B10B-PH-SM4-TB_1x10-1MP_P2.00mm_Vertical"
+  mpns         = ["B10B-PH-SM4-TB"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 11
+  pin_numbers  = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "MP"]   # the datasheet numbers these pins and names none of them
