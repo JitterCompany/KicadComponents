@@ -1,0 +1,28 @@
+doc_id       = "https://www.diodes.com/assets/Datasheets/AP7380.pdf"
+manufacturer = "Diodes Incorporated"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "AP7380-50W5-7"
+  package      = "SOT-23-5"
+  mpns         = ["AP7380-50W5-7"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 5
+
+    [variant.pins]
+    1 = "VIN"
+    2 = "GND"
+    3 = "EN"
+    4 = "NC"
+    5 = "VOUT"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Jitter_Components:AP7380-50W5"]
+
+    [variant.alias_for.pins]
+    1 = "IN"   # datasheet: VIN
+    5 = "OUT"   # datasheet: VOUT

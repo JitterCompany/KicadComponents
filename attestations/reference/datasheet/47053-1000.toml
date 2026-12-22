@@ -1,0 +1,18 @@
+doc_id       = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/470/47053/470531000_sd.pdf"
+manufacturer = "Molex"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  symbol_checked = "Connector_Generic:Conn_01x04"
+  pad_layout   = "same"
+  joined       = []
+  part         = "47053-1000"
+  package      = "FanPinHeader_1x04_P2.54mm_Vertical"
+  mpns         = ["47053-1000"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 4
+  pin_numbers  = ["1", "2", "3", "4"]   # the datasheet numbers these pins and names none of them

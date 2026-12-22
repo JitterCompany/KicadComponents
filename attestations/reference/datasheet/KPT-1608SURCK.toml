@@ -1,0 +1,14 @@
+doc_id       = "https://www.kingbrightusa.com/images/catalog/SPEC/KPT-1608SURCK.pdf"
+manufacturer = "Kingbright"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  mark         = "other: arrow pointing to cathode"
+  part         = "KPT-1608SURCK"
+  package      = "LED_0603_1608Metric"
+  mpns         = ["KPT-1608SURCK"]
+  confidence   = "manual"
+  marked       = "cathode"

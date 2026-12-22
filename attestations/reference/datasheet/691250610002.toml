@@ -1,0 +1,15 @@
+doc_id       = "https://www.we-online.com/components/products/datasheet/691250610002.pdf"
+manufacturer = "Würth Elektronik"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "691250610002"
+  package      = "TerminalBlock_Wurth_WR-TBL_691250610002_1x02_P6.35mm_Horizontal"
+  mpns         = ["691250610002"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 2
+  pin_numbers  = ["1", "2"]   # the datasheet numbers these pins and names none of them

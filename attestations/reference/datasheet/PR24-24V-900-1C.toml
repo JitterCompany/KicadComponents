@@ -1,0 +1,17 @@
+doc_id       = "https://www.sameskydevices.com/product/resource/pr24.pdf"
+manufacturer = "CUI Devices"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  pad_layout   = "same"
+  joined       = []
+  part         = "PR24-24V-900-1C"
+  package      = "Relay_SPDT_CUI_PR24-XX-900-1C"
+  mpns         = ["PR24-24V-900-1C"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 5
+  pin_numbers  = ["1", "2", "3", "4", "5"]   # the datasheet numbers these pins and names none of them

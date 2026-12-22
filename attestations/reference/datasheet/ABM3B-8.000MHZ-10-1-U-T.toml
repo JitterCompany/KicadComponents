@@ -1,0 +1,29 @@
+doc_id       = "https://abracon.com/Resonators/abm3b.pdf"
+manufacturer = "ABRACON"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "ABM3B-8.000MHZ-10-1-U-T"
+  package      = "Crystal_SMD_4pin_5.0x3.2mm"
+  mpns         = ["ABM3B-8.000MHZ-10-1-U-T"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 4
+
+    [variant.pins]
+    1 = "a"
+    2 = "gnd"
+    3 = "b"
+    4 = "gnd"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Device:Crystal_GND24_Small"]
+
+    [variant.alias_for.pins]
+    1 = "1"   # datasheet: a
+    2 = "G"   # datasheet: gnd
+    3 = "3"   # datasheet: b
+    4 = "G"   # datasheet: gnd

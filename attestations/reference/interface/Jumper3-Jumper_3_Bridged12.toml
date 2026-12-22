@@ -1,0 +1,19 @@
+# provenance: hints read from Jumper3.md, table under 'Jumper3: 3-pin selector jumper'; each one still needs a person to check it
+
+interface    = "Jumper3"
+spec         = "Jumper3.md"
+origin       = "spec-read"
+extracted_by = "bomcheck (hints only)"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "Jumper3 Jumper_3_Bridged12"
+  symbols      = ["Jumper:Jumper_3_Bridged12"]
+  confidence   = "reviewed"
+  pin_count    = 3
+
+    [variant.pins]
+    1 = "A"
+    2 = "C"
+    3 = "B"

@@ -1,0 +1,14 @@
+doc_id       = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1209.pdf"
+manufacturer = "Panasonic"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  mark         = "band"
+  part         = "EEUFC1V681S"
+  package      = "CP_Radial_D16.0mm_P7.50mm"
+  mpns         = ["EEUFC1V681S"]
+  confidence   = "manual"
+  marked       = "minus"

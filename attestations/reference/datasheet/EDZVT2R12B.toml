@@ -1,0 +1,14 @@
+doc_id       = "https://nl.mouser.com/datasheet/2/348/edzvt2r12b_e-1870978.pdf"
+manufacturer = "ROHM Semiconductor"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  mark         = "band"
+  part         = "EDZVT2R12B"
+  package      = "D_SOD-523"
+  mpns         = ["EDZVT2R12B"]
+  confidence   = "manual"
+  marked       = "cathode"

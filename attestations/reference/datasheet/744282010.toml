@@ -1,0 +1,17 @@
+doc_id       = "https://www.we-online.com/components/products/datasheet/744282010.pdf"
+manufacturer = "Wurth Elektronik"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  pad_layout   = "same"
+  dots         = ["1", "2"]
+  joined       = [["1", "3"], ["2", "4"]]
+  part         = "744282010"
+  package      = "L_CommonMode_Wuerth_WE-SCC"
+  mpns         = ["744282010"]
+  confidence   = "manual"
+  pin_count    = 4
+  pin_numbers  = ["1", "2", "3", "4"]   # the datasheet numbers these pins and names none of them

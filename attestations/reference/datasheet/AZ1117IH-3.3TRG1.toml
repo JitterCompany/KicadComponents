@@ -1,0 +1,26 @@
+doc_id       = "https://www.diodes.com/assets/Datasheets/AZ1117I.pdf"
+manufacturer = "Diodes Incorporated"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "AZ1117IH-3.3TRG1"
+  package      = "SOT-223-3_TabPin2"
+  mpns         = ["AZ1117IH-3.3TRG1"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 3
+
+    [variant.pins]
+    1 = "GND"
+    2 = "OUTPUT"
+    3 = "INPUT"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Regulator_Linear:AZ1117-3.3"]
+
+    [variant.alias_for.pins]
+    2 = "VO"   # datasheet: OUTPUT
+    3 = "VI"   # datasheet: INPUT

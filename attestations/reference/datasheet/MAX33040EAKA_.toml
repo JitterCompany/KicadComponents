@@ -1,0 +1,31 @@
+# provenance: confirmed — MAX33040EAKA+ appears as a whole token on page(s) 18
+
+doc_id       = "UNKNOWN-DOC"
+manufacturer = "Maxim Integrated Products"
+origin       = "datasheet"
+extracted_by = "bomcheck-extract"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  package      = ""
+  mpns         = ["MAX33040EAKA+"]
+  source       = "pages auto"
+  confidence   = "reviewed"
+  pin_count    = 8   # from the package description, never the symbol
+
+    [variant.pins]
+    1 = "TXD"
+    2 = "GND"
+    3 = "VDD"
+    4 = "RXD"
+    5 = "SHDN"
+    6 = "CANL"
+    7 = "CANH"
+    8 = "STBY"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Jitter_Components:MAX33040EAKA+"]
+
+    [variant.alias_for.pins]
+    3 = "VCC"   # datasheet: VDD

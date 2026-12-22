@@ -1,0 +1,18 @@
+doc_id       = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43045/430450421_sd.pdf"
+manufacturer = "Molex"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  symbol_checked = "Connector_Generic:Conn_02x02_Top_Bottom"
+  pad_layout   = "same"
+  joined       = []
+  part         = "43045-0421"
+  package      = "Molex_Micro-Fit_3.0_43045-0421_2x02-1MP_P3.00mm_Horizontal"
+  mpns         = ["43045-0421"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 4
+  pin_numbers  = ["1", "2", "3", "4"]   # the datasheet numbers these pins and names none of them

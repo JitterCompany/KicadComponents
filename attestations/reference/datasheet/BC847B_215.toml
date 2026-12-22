@@ -1,0 +1,19 @@
+# provenance: family-only — a series document for 'BC847B'; it never prints the full order code 'BC847B,215' -- confirm it covers this variant
+
+doc_id       = "UNKNOWN-DOC"
+manufacturer = "Nexperia"
+origin       = "datasheet"
+extracted_by = "bomcheck-extract"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  package      = ""
+  mpns         = ["BC847B,215"]
+  source       = "pages auto"
+  confidence   = "reviewed"
+
+    [variant.pins]
+    1 = "B"
+    2 = "E"
+    3 = "C"

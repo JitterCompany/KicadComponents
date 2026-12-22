@@ -1,0 +1,17 @@
+doc_id       = "https://www.murata.com/en-us/products/productdetail?partno=PLT10HH101150PN%23"
+manufacturer = "Murata"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  pad_layout   = "same"
+  joined       = [["1", "2"], ["3", "4"]]
+  part         = "PLT10HH101150PNL"
+  package      = "L_CommonModeChoke_Murata_PLT10HH101150PNL"
+  mpns         = ["PLT10HH101150PNL"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 4
+  pin_numbers  = ["1", "2", "3", "4"]   # the datasheet numbers these pins and names none of them

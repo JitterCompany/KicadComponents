@@ -1,0 +1,31 @@
+# provenance: confirmed — TXU0104PWR appears as a whole token on page(s) 29, 31, 32
+
+doc_id       = "TXUN0104"
+manufacturer = "Texas Instruments"
+origin       = "datasheet"
+extracted_by = "bomcheck-extract"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  package      = ""
+  mpns         = ["TXU0104PWR"]
+  source       = "pages auto"
+  confidence   = "reviewed"
+  pin_count    = 14   # from the orderable-parts table, never the symbol
+
+    [variant.pins]
+    1 = "VCCA"
+    2 = "A1"
+    3 = "A2"
+    4 = "A3"
+    5 = "A4"
+    6 = "NC"
+    7 = "GND"
+    8 = "OE"
+    9 = "NC"
+    10 = "B4Y"
+    11 = "B3Y"
+    12 = "B2Y"
+    13 = "B1Y"
+    14 = "VCCB"

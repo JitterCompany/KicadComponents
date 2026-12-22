@@ -1,0 +1,18 @@
+doc_id       = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/105/105309/1053091203_sd.pdf"
+manufacturer = "Molex"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  symbol_checked = "Connector_Generic:Conn_01x05"
+  pad_layout   = "same"
+  joined       = []
+  part         = "105309-1205"
+  package      = "Molex_Nano-Fit_105309-xx05_1x05_P2.50mm_Vertical"
+  mpns         = ["105309-1205"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 5
+  pin_numbers  = ["1", "2", "3", "4", "5"]   # the datasheet numbers these pins and names none of them

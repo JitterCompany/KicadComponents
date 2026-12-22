@@ -1,0 +1,34 @@
+doc_id       = "SLVSE57C"
+manufacturer = "Texas Instruments"
+origin       = "datasheet"
+extracted_by = "Claude (typed in from the PDF)"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  package      = "WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+  mpns         = ["TPS259570"]
+  source       = "SLVSE57C Rev C, Pin Functions table, page 4, DSG (WSON-8) package"
+  confidence   = "reviewed"
+  pin_count    = 9   # 8 leads plus the exposed pad
+  active_low   = ["6"]   # FLT is printed with an overbar (page 4 drawing and table)
+
+    [variant.pins]
+    1 = "dVdt"
+    2 = "EN/UVLO"
+    3 = "IN"
+    4 = "IN"
+    5 = "OUT"
+    6 = "FLT"   # printed with an overbar: active low, open drain
+    7 = "ILM"
+    8 = "GND"
+    9 = "GND"   # exposed thermal pad, datasheet "PAD" (GND); KiCad numbers it 9
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Jitter_IC:TPS2595xx"]
+
+    [variant.alias_for.pins]
+    1 = "dV/dT"   # datasheet: dVdt
+    3 = "VIN"   # datasheet: IN
+    4 = "VIN"   # datasheet: IN
+    7 = "ILIM"   # datasheet: ILM

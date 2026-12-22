@@ -1,0 +1,15 @@
+doc_id       = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=826629&DocType=Customer+Drawing&DocLang=English"
+manufacturer = "TE Connectivity"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "826629-2"
+  package      = "PinHeader_1x02_P2.54mm_Vertical"
+  mpns         = ["826629-2"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 2
+  pin_numbers  = ["1", "2"]   # the datasheet numbers these pins and names none of them

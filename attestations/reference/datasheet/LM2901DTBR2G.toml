@@ -1,0 +1,49 @@
+doc_id       = "https://www.onsemi.com/pdf/datasheet/lm339-d.pdf"
+manufacturer = "On Semiconductor"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "LM2901DTBR2G"
+  package      = "TSSOP-14_4.4x5mm_P0.65mm"
+  mpns         = ["LM2901DTBR2G"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 14
+
+    [variant.pins]
+    1 = "out2"
+    2 = "out1"
+    3 = "vcc"
+    4 = "in1-"
+    5 = "in1+"
+    6 = "in2-"
+    7 = "in2+"
+    8 = "in3-"
+    9 = "in3+"
+    10 = "in4-"
+    11 = "in4+"
+    12 = "GND"
+    13 = "out4"
+    14 = "out3"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Comparator:LM2901"]
+
+    [variant.alias_for.pins]
+    1 = ""   # datasheet: out2
+    2 = ""   # datasheet: out1
+    3 = "V+"   # datasheet: vcc
+    4 = "-"   # datasheet: in1-
+    5 = "+"   # datasheet: in1+
+    7 = "+"   # datasheet: in2+
+    8 = "-"   # datasheet: in3-
+    9 = "+"   # datasheet: in3+
+    10 = "-"   # datasheet: in4-
+    11 = "+"   # datasheet: in4+
+    12 = "V-"   # datasheet: GND
+    13 = ""   # datasheet: out4
+    14 = ""   # datasheet: out3
+    6 = "-"   # datasheet: in2-

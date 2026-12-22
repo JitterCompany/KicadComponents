@@ -1,0 +1,14 @@
+doc_id       = "https://www.rohm.com/products/leds-and-laser-diodes/leds/chip-leds/sml-210mt-product"
+manufacturer = "Rohm"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  mark         = "dot"
+  part         = "SML-210MTT86"
+  package      = "LED_0805_2012Metric"
+  mpns         = ["SML-210MTT86"]
+  confidence   = "manual"
+  marked       = "cathode"

@@ -1,0 +1,25 @@
+doc_id       = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43045/430450421_sd.pdf"
+manufacturer = "Molex"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "43045-0221"
+  package      = "Molex_Micro-Fit_3.0_43045-0221_2x01-1MP_P3.00mm_Horizontal"
+  mpns         = ["43045-0221"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 2
+
+    [variant.pins]
+    1 = "1"
+    2 = "2"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Connector_Generic:Conn_01x02"]
+
+    [variant.alias_for.pins]
+    1 = "Pin_1"   # datasheet: 1
+    2 = "Pin_2"   # datasheet: 2

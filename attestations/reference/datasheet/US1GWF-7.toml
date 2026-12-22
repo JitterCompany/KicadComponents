@@ -1,0 +1,15 @@
+doc_id       = "d4c8afe39fdfa1783b95.pdf"
+manufacturer = "Diodes Incorporated"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  mark         = "band"
+  part         = "US1GWF-7"
+  package      = "D_SOD-123F"
+  mpns         = ["US1GWF-7"]
+  confidence   = "manual"
+  marked       = "cathode"
+  # datasheet page 1: "Polarity: Cathode Band" -> cathode?

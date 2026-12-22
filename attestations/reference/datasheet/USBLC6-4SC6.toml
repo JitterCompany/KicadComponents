@@ -1,0 +1,23 @@
+# provenance: confirmed — USBLC6-4SC6 appears as a whole token on page(s) 4, 5, 6, 7, 8, 9
+
+doc_id       = "UNKNOWN-DOC"
+manufacturer = "STMicroelectronics"
+origin       = "datasheet"
+extracted_by = "bomcheck-extract"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  package      = ""
+  mpns         = ["USBLC6-4SC6"]
+  source       = "pages auto"
+  confidence   = "reviewed"
+  pin_count    = 6   # from the footprint package size, never the symbol
+
+    [variant.pins]
+    1 = "I/O1"
+    2 = "GND"
+    3 = "I/O2"
+    4 = "I/O3"
+    5 = "VBUS"
+    6 = "I/O4"

@@ -1,0 +1,58 @@
+# provenance: confirmed — STLINK-V3MODS appears as a whole token on page(s) 1, 2, 3, 4, 5, 6
+
+doc_id       = "UM2502"
+manufacturer = "STMicroelectronics"
+origin       = "datasheet"
+extracted_by = "bomcheck-extract"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  package      = ""
+  mpns         = ["STLINK-V3MODS"]
+  source       = "UM2502 Rev 3, Table 3 (32-pin edge connector), pages 19-20"
+  confidence   = "reviewed"
+
+    [variant.pins]
+    1 = "Bridge UART RX"
+    2 = "Bridge UART CTS"
+    3 = "Bridge UART RTS"
+    4 = "T_JTMS/T_SWDIO"
+    5 = "GNDDetect"
+    6 = "T_JTDO/T_SWO"
+    7 = "Bridge SPI CLK"
+    8 = "GND"
+    9 = "Bridge CAN RX"
+    10 = "Bridge CAN TX"
+    11 = "Bridge UART TX"
+    12 = "T_VCP_TX"
+    13 = "T_JCLK/T_SWCLK"
+    14 = "Bridge SPI NSS"
+    15 = "T_VCP_RX"
+    16 = "Bridge I2C SCL"
+    17 = "Bridge I2C SDA"
+    18 = "Bridge GPIO0"
+    19 = "Bridge GPIO1"
+    20 = "Bridge GPIO2"
+    21 = "Bridge GPIO3"
+    22 = "5 V"
+    23 = "Bridge SPI MISO"
+    24 = "GND"
+    25 = "Bridge SPI MOSI"
+    26 = "GND"
+    27 = "GND"
+    28 = "T_JTDI/NC"
+    29 = "GND"
+    30 = "T_VCC"
+    31 = "T_NRST"
+    32 = "T_SW_DIR"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Jitter_Components:STLINK-V3MODS"]
+
+    [variant.alias_for.pins]
+    8 = "GND_2"   # datasheet: GND
+    22 = "5V_OPT"   # datasheet: 5 V
+    26 = "GND2"   # datasheet: GND
+    27 = "GND3"   # datasheet: GND
+    29 = "GND4"   # datasheet: GND

@@ -1,0 +1,32 @@
+doc_id       = "https://www.renesas.com/en/document/dst/at25sf641b-datasheet"
+manufacturer = "Renesas / Dialog"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "AT25SF641B-SHB-B"
+  package      = "SOIC-8_5.3x5.3mm_P1.27mm"
+  mpns         = ["AT25SF641B-SHB-B"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 8
+
+    [variant.pins]
+    1 = "~CS"
+    2 = "MISO"
+    3 = "~WP/IO2"
+    4 = "GND"
+    5 = "MOSI/IO0"
+    6 = "SCLK"
+    7 = "~HOLD/IO3"
+    8 = "VCC"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Jitter_IC:SPI-flash-8pin"]
+
+    [variant.alias_for.pins]
+    2 = "DO"   # datasheet: MISO
+    5 = "DI"   # datasheet: MOSI/IO0
+    6 = "CLK"   # datasheet: SCLK

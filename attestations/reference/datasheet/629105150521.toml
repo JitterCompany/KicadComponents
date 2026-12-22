@@ -1,0 +1,33 @@
+doc_id       = "https://www.we-online.com/components/products/datasheet/629105150521.pdf"
+manufacturer = "Wurth"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "629105150521"
+  package      = "USB_Micro-B_Wuerth_629105150521"
+  mpns         = ["629105150521"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 6
+
+    [variant.pins]
+    1 = "1"
+    2 = "2"
+    3 = "3"
+    4 = "4"
+    5 = "5"
+    6 = "MP"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["Connector:USB_OTG"]
+
+    [variant.alias_for.pins]
+    1 = "VBUS"   # datasheet: 1
+    2 = "D-"   # datasheet: 2
+    3 = "D+"   # datasheet: 3
+    4 = "ID"   # datasheet: 4
+    5 = "GND"   # datasheet: 5
+    6 = "Shield"   # datasheet: MP

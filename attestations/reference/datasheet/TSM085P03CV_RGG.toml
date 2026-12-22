@@ -1,0 +1,24 @@
+doc_id       = "https://services.taiwansemi.com/storage/resources/datasheet/TSM085P03CV_B2405.pdf"
+manufacturer = "Taiwan Semiconductor"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "TSM085P03CV RGG"
+  package      = "PDFN33-1EP_3x3mm_P0.65mm"
+  mpns         = ["TSM085P03CV RGG"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 8
+
+    [variant.pins]
+    1 = "S"
+    2 = "S"
+    3 = "S"
+    4 = "G"
+    5 = "D"
+    6 = "D"
+    7 = "D"
+    8 = "D"

@@ -1,0 +1,17 @@
+doc_id       = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=826629&DocType=Customer+Drawing&DocLang=English"
+manufacturer = "TE Connectivity"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  pad_layout   = "same"
+  joined       = []
+  part         = "826629-3"
+  package      = "PinHeader_1x03_P2.54mm_Vertical"
+  mpns         = ["826629-3"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 3
+  pin_numbers  = ["1", "2", "3"]   # the datasheet numbers these pins and names none of them

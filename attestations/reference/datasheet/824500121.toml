@@ -1,0 +1,15 @@
+doc_id       = "https://www.we-online.com/components/products/datasheet/824500121.pdf"
+manufacturer = "Wurth Elektronik"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  mark         = "band"
+  part         = "824500121"
+  package      = "WE-TVSP_TVS_DIODE_polarizeed"
+  mpns         = ["824500121"]
+  confidence   = "manual"
+  marked       = "cathode"
+  # datasheet page 1: "Cathode Band" -> cathode?

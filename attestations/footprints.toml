@@ -1,0 +1,14 @@
+# Which pad a footprint's polarity marking points at, confirmed by a
+# person where bomcheck could not tell from the silk and fab.
+
+[[footprint]]
+name       = "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+marked_pad = "2"   # "" = no marking
+by         = "Sjors de Wit"
+on         = "2026-12-22"
+
+[[footprint]]
+name       = "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
+marked_pad = "2"   # "" = no marking
+by         = "Sjors de Wit"
+on         = "2026-12-22"

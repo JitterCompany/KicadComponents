@@ -1,0 +1,47 @@
+doc_id       = "https://www.onsemi.com/pdf/datasheet/mc74lvx14-d.pdf"
+manufacturer = "ON Semiconductor"
+origin       = "manual"
+extracted_by = "Sjors de Wit"
+reviewed_by  = "Sjors de Wit"
+reviewed_on  = "2026-12-22"
+
+  [[variant]]
+  part         = "MC74LVX14DR2G"
+  package      = "SOIC-14_3.9x8.7mm_P1.27mm"
+  mpns         = ["MC74LVX14DR2G"]
+  source       = ""
+  confidence   = "manual"
+  pin_count    = 14
+
+    [variant.pins]
+    1 = "a0"
+    2 = "~o0"
+    3 = "a1"
+    4 = "~o1"
+    5 = "a2"
+    6 = "~o2"
+    7 = "GND"
+    8 = "~o3"
+    9 = "a3"
+    10 = "~o4"
+    11 = "a4"
+    12 = "~o5"
+    13 = "a5"
+    14 = "vcc"
+
+    [[variant.alias_for]]   # accepted for these symbols only
+    symbols = ["74xx:74HC7014"]
+
+    [variant.alias_for.pins]
+    1 = ""   # datasheet: a0
+    2 = ""   # datasheet: ~o0
+    3 = ""   # datasheet: a1
+    4 = ""   # datasheet: ~o1
+    5 = ""   # datasheet: a2
+    6 = ""   # datasheet: ~o2
+    8 = ""   # datasheet: ~o3
+    9 = ""   # datasheet: a3
+    10 = ""   # datasheet: ~o4
+    11 = ""   # datasheet: a4
+    12 = ""   # datasheet: ~o5
+    13 = ""   # datasheet: a5
