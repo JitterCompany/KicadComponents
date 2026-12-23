@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "C&K (Littelfuse) PTS636 SM43J SMTR LFS tactile switch, 6.0 x 3.5 mm, 4.3 mm high, J-lead; land per C&K datasheet B-136 (SMT J leads 4.3 & 5.0 mm); 3D model: KiCad EVQPE1 (same 6.0 x 3.5 x 4.3 envelope), https://www.ckswitches.com/media/2779/pts636.pdf")
+	(descr "C&K (Littelfuse) PTS636 SM43J SMTR LFS tactile switch, 6.0 x 3.5 mm, 4.3 mm high, J-lead; land per C&K datasheet B-136 (SMT J leads 4.3 & 5.0 mm); 3D model: C&K STEP (Y-up, rotated -90 deg about X), https://www.ckswitches.com/media/2779/pts636.pdf")
 	(tags "tactile switch PTS636 C&K J-lead")
 	(property "Reference" "REF**"
 		(at 0 -2.65 0)
@@ -260,15 +260,15 @@
 		(uuid "36e79cc6-a8ae-4bc9-bf08-c2e74255a454")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_EVQPE1.step"
+	(model "${JITTER}/PTS636SM43JSMTR_LFS.stp"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 1.625)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -90 0 0)
 		)
 	)
 )
