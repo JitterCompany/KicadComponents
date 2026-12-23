@@ -1,0 +1,274 @@
+(footprint "C&K_PTS636_SM43J_button"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "C&K (Littelfuse) PTS636 SM43J SMTR LFS tactile switch, 6.0 x 3.5 mm, 4.3 mm high, J-lead; land per C&K datasheet B-136 (SMT J leads 4.3 & 5.0 mm); 3D model: KiCad EVQPE1 (same 6.0 x 3.5 x 4.3 envelope), https://www.ckswitches.com/media/2779/pts636.pdf")
+	(tags "tactile switch PTS636 C&K J-lead")
+	(property "Reference" "REF**"
+		(at 0 -2.65 0)
+		(layer "F.SilkS")
+		(uuid "136fffcf-805a-4310-8356-5b718da7584a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C&K_PTS636_SM43J_button"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a792b096-6084-4507-83b5-1f8658b2596f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "240150b6-a8a8-4ff0-a1af-1e8559255877")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1c98adb4-3b27-4bff-ae64-23470e6548ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.1 -1.85)
+		(end -3.1 -1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1931effb-24fa-4bf2-8a60-30af3a025d94")
+	)
+	(fp_line
+		(start -3.1 1.2)
+		(end -3.1 1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53ef9f09-61a4-4070-a63f-42dd0bf6ff70")
+	)
+	(fp_line
+		(start -3.1 1.85)
+		(end 3.1 1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2deb4bab-ea1c-4fa6-82f9-6496807400a2")
+	)
+	(fp_line
+		(start 3.1 -1.85)
+		(end -3.1 -1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa08fd8c-3dff-4d3c-af31-302d758dcbcb")
+	)
+	(fp_line
+		(start 3.1 -1.85)
+		(end 3.1 -1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "239c4045-824f-4f66-96f6-0fe6bc49fbb7")
+	)
+	(fp_line
+		(start 3.1 1.85)
+		(end 3.1 1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "882a0ad5-6fdc-4dfd-8119-08a6e016121f")
+	)
+	(fp_line
+		(start -3.95 -2)
+		(end 3.95 -2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9ae291d1-4bd4-47fc-92e9-5e9c27d979b9")
+	)
+	(fp_line
+		(start -3.95 2)
+		(end -3.95 -2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "68557c3b-0376-4262-a94b-0b972ff3003f")
+	)
+	(fp_line
+		(start 3.95 -2)
+		(end 3.95 2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5681327d-e65c-4bec-9428-80871dca86c0")
+	)
+	(fp_line
+		(start 3.95 2)
+		(end -3.95 2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "803d0937-5a00-4645-8676-e851bd921443")
+	)
+	(fp_line
+		(start -3 -1.75)
+		(end 3 -1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "74611d42-7842-49d3-8204-a2b16bd7cc70")
+	)
+	(fp_line
+		(start -3 1.75)
+		(end -3 -1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4671123b-7872-419b-aae2-80f16d1c5d45")
+	)
+	(fp_line
+		(start -1.5 -0.75)
+		(end 1.5 -0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7837205c-f989-44a2-9dfd-c02b7f5acf94")
+	)
+	(fp_line
+		(start -1.5 0.75)
+		(end -1.5 -0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "504c2315-5afd-41d3-b538-c4ff15bdb98f")
+	)
+	(fp_line
+		(start 1.5 -0.75)
+		(end 1.5 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ce1d0174-a6eb-4569-8eaa-3edca489e6cc")
+	)
+	(fp_line
+		(start 1.5 0.75)
+		(end -1.5 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "07dc81df-e9d7-4604-bf01-bed3d23e9ec9")
+	)
+	(fp_line
+		(start 3 -1.75)
+		(end 3 1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1c2914a2-0c7a-43c5-9adf-9f524c6d4de5")
+	)
+	(fp_line
+		(start 3 1.75)
+		(end -3 1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "94bb0fbb-5423-48ea-a6e7-25b9a7bcca40")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.65 0)
+		(layer "F.Fab")
+		(uuid "58a04052-7bf8-4ee9-af71-8be0ed409877")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.25 0)
+		(size 0.9 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "50f182ff-bcab-4e59-86ca-252fbea501de")
+	)
+	(pad "2" smd rect
+		(at 3.25 0)
+		(size 0.9 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "36e79cc6-a8ae-4bc9-bf08-c2e74255a454")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_EVQPE1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
